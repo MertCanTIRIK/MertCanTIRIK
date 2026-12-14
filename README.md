@@ -19,6 +19,9 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
+![Expo Go](https://img.shields.io/badge/Expo_Go-000020?logo=expo&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
@@ -36,24 +39,36 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![Turso](https://img.shields.io/badge/Turso-4FF8D2?logo=turso&logoColor=black)
+![DB Browser for SQLite](https://img.shields.io/badge/DB_Browser_for_SQLite-003B57?logo=sqlite&logoColor=white)
+![SQL Server Management Studio](https://img.shields.io/badge/SQL_Server_Management_Studio-CC2927?logo=microsoftsqlserver&logoColor=white)
 
 **Sunucu ve barındırma:**
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?logo=windows&logoColor=white)
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Linux Server](https://img.shields.io/badge/Linux_Server-FCC624?logo=linux&logoColor=black)
 ![Natro](https://img.shields.io/badge/Natro-1E88E5?logo=icloud&logoColor=white)
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?logo=cpanel&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![IIS](https://img.shields.io/badge/IIS-0078D6?logo=windows&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
+
+Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma.
 
 **Araçlar ve platformlar:**
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?logo=visualstudio&logoColor=white)
+
+**Tasarım ve 3D:**
+![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6B00?logo=autodesk&logoColor=white)
+![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?logo=sketchup&logoColor=white)
+![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?logo=autodesk&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white)
+![Affinity](https://img.shields.io/badge/Affinity-222324?logo=affinity&logoColor=white)
 
 ### 📂 Projelerim
 
