@@ -69,7 +69,7 @@ Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunu
 ![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?logo=sketchup&logoColor=white)
 ![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?logo=autodesk&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white)
-![Affinity](https://img.shields.io/badge/Affinity-222324?logo=affinity&logoColor=white)
+![Affinity](https://img.shields.io/badge/Affinity-2E7D32?logo=affinity&logoColor=white)
 
 ### 📂 Projelerim
 
