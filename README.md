@@ -43,6 +43,10 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Natro](https://img.shields.io/badge/Natro-1E88E5?logo=icloud&logoColor=white)
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?logo=cpanel&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-0078D6?logo=windows&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 **Araçlar ve platformlar:**
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
