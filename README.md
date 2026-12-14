@@ -53,9 +53,10 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![IIS](https://img.shields.io/badge/IIS-0078D6?logo=windows&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
 
-Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma.
+Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma; Cloudflare ile SSL sertifikası ve güvenlik ayarları.
 
 **Araçlar ve platformlar:**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
