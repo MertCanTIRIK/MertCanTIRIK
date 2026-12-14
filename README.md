@@ -42,6 +42,7 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?logo=ubuntu&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Natro](https://img.shields.io/badge/Natro-1E88E5?logo=icloud&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?logo=cpanel&logoColor=white)
 
 **Araçlar ve platformlar:**
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
