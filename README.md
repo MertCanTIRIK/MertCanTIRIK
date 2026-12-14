@@ -40,7 +40,7 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
 | [Öğrenci Takip Mobil](https://github.com/MertCanTIRIK/mobil-ogrenci-takip-sistemi) | Kurumlar için mobil öğrenci takip uygulaması: yoklama, değerlendirme, sınav | Expo, React Native, Firebase |
-| [Ferisyo](https://github.com/MertCanTIRIK/siparis-takip-ferisyo) | Restoran sipariş takip sistemi | React, TypeScript, Firebase |
+| Ferisyo 🔒 | Restoran sipariş takip sistemi (özel proje, canlı kullanımda) | React, TypeScript, Firebase |
 | [Öğrenci Takip Web](https://github.com/MertCanTIRIK/web-ogrenci-takip-sistemi) | Çok kurumlu öğrenci takip web sistemi: deneme, yoklama, muhasebe | PHP, MariaDB |
 | [Sınav Kayıt Sitesi](https://github.com/MertCanTIRIK/sinav-kayit-web) | Ödüllü deneme sınavı kayıt sitesi | Next.js, TypeScript |
 | [Stok Takip](https://github.com/MertCanTIRIK/stok-takip-programi) | Stok takip masaüstü programı | C#, WinForms, SQL Server |
@@ -60,7 +60,7 @@ I'm a software student building desktop, web and mobile applications. I enjoy pl
 | Project | Description | Tech |
 |---|---|---|
 | [Öğrenci Takip Mobil](https://github.com/MertCanTIRIK/mobil-ogrenci-takip-sistemi) | Mobile student tracking app for institutions: attendance, evaluations, exams | Expo, React Native, Firebase |
-| [Ferisyo](https://github.com/MertCanTIRIK/siparis-takip-ferisyo) | Restaurant order tracking system | React, TypeScript, Firebase |
+| Ferisyo 🔒 | Restaurant order tracking system (private project, in production) | React, TypeScript, Firebase |
 | [Öğrenci Takip Web](https://github.com/MertCanTIRIK/web-ogrenci-takip-sistemi) | Multi-institution student tracking web system: exams, attendance, accounting | PHP, MariaDB |
 | [Exam Registration Site](https://github.com/MertCanTIRIK/sinav-kayit-web) | Registration site for a mock exam with prizes | Next.js, TypeScript |
 | [Stock Tracking](https://github.com/MertCanTIRIK/stok-takip-programi) | Desktop inventory management app | C#, WinForms, SQL Server |
