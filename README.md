@@ -11,9 +11,9 @@
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
 **Web ve mobil / Web & mobile:**
@@ -36,6 +36,7 @@
 **Veritabanı ve servisler / Databases & services:**
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
@@ -47,6 +48,7 @@
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?logo=windows&logoColor=white)
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?logo=ubuntu&logoColor=white)
 ![Linux Server](https://img.shields.io/badge/Linux_Server-FCC624?logo=linux&logoColor=black)
+![VPS Server](https://img.shields.io/badge/VPS_Server-455A64)
 ![Natro](https://img.shields.io/badge/Natro-1E88E5?logo=icloud&logoColor=white)
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?logo=cpanel&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
@@ -57,9 +59,9 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
 
-🇹🇷 Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma; Cloudflare ile SSL sertifikası ve güvenlik ayarları.
+**TR:** Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma; Cloudflare ile SSL sertifikası ve güvenlik ayarları.
 
-🇬🇧 Setting up and managing Windows and Ubuntu based VPS servers; turning an old computer into a local server and exposing it to the internet with Cloudflare Tunnel when needed; SSL certificates and security settings with Cloudflare.
+**EN:** Setting up and managing Windows and Ubuntu based VPS servers; turning an old computer into a local server and exposing it to the internet with Cloudflare Tunnel when needed; SSL certificates and security settings with Cloudflare.
 
 **Araçlar / Tools:**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
