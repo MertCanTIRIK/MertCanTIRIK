@@ -1,14 +1,10 @@
-# Merhaba, ben Mert Can 👋
+# Merhaba, ben Mert Can 👋 / Hi, I'm Mert Can
 
 [Türkçe](#türkçe) | [English](#english)
 
-## Türkçe
+## 🛠️ Teknolojiler / Technologies
 
-Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. Projelerimi baştan sona kendim planlayıp hayata geçirmeyi seviyorum: veritabanı tasarımı, arayüz ve kurulum dahil.
-
-### 🛠️ Kullandığım teknolojiler
-
-**Diller:**
+**Diller / Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -17,25 +13,27 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-**Web ve mobil:**
+**Web ve mobil / Web & mobile:**
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
 ![Expo Go](https://img.shields.io/badge/Expo_Go-000020?logo=expo&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
-**Masaüstü:**
+**Masaüstü / Desktop:**
 ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?logo=python&logoColor=white)
 ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?logo=qt&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D6?logo=dotnet&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 
-**Veritabanı ve servisler:**
+**Veritabanı ve servisler / Databases & services:**
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
@@ -45,7 +43,7 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![DB Browser for SQLite](https://img.shields.io/badge/DB_Browser_for_SQLite-003B57?logo=sqlite&logoColor=white)
 ![SQL Server Management Studio](https://img.shields.io/badge/SQL_Server_Management_Studio-CC2927?logo=microsoftsqlserver&logoColor=white)
 
-**Sunucu ve barındırma:**
+**Sunucu ve barındırma / Servers & hosting:**
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?logo=windows&logoColor=white)
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?logo=ubuntu&logoColor=white)
 ![Linux Server](https://img.shields.io/badge/Linux_Server-FCC624?logo=linux&logoColor=black)
@@ -59,20 +57,28 @@ Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
 
-Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma; Cloudflare ile SSL sertifikası ve güvenlik ayarları.
+🇹🇷 Windows ve Ubuntu tabanlı VPS kurulumu ve yönetimi; eski bir bilgisayarı sunucuya dönüştürüp yerel ağda kullanma, gerektiğinde Cloudflare Tunnel ile internete açma; Cloudflare ile SSL sertifikası ve güvenlik ayarları.
 
-**Araçlar ve platformlar:**
+🇬🇧 Setting up and managing Windows and Ubuntu based VPS servers; turning an old computer into a local server and exposing it to the internet with Cloudflare Tunnel when needed; SSL certificates and security settings with Cloudflare.
+
+**Araçlar / Tools:**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?logo=visualstudio&logoColor=white)
 
-**Tasarım ve 3D:**
+**Tasarım ve 3D / Design & 3D:**
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6B00?logo=autodesk&logoColor=white)
 ![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?logo=sketchup&logoColor=white)
 ![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?logo=autodesk&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white)
 ![Affinity](https://img.shields.io/badge/Affinity-4CAF50?logo=affinity&logoColor=white)
+
+---
+
+## Türkçe
+
+Yazılım öğrencisiyim. Masaüstü, web ve mobil uygulamalar geliştiriyorum. Projelerimi baştan sona kendim planlayıp hayata geçirmeyi seviyorum: veritabanı tasarımı, arayüz ve kurulum dahil.
 
 ### 📂 Projelerim
 
